@@ -1,0 +1,28 @@
+IDEA ARCADE — OFFLINE VERIFICATION
+
+Test environment: headless Chromium, direct file:// launch of index.html,
+browser networking disabled. Desktop: 1280 x 1800. Mobile layout: 390 x 844.
+
+PASSED
+- Exact comparison of all 500 original entries against the supplied file.
+- Ten categories, each containing all 50 defaults in the original order.
+- Spin all and independent individual spins with natural animation completion.
+- Immediate individual stop and stop all.
+- Reroll unlocked; locked results remain unchanged; all-locked rolls disabled.
+- Final selected values belong to their respective categories.
+- Rejection-sampling test rejects out-of-range randomness (no modulo bias).
+- Generated concept contains all ten selected results.
+- Save, reload, revisit exact saved results and delete with persistence.
+- Add/edit/delete category entries with local persistence.
+- Empty and duplicate-entry category validation.
+- Restore original category entries without deleting saved ideas.
+- Sound toggle and persistent sound preference.
+- Failed localStorage writes display a warning and do not claim success.
+- Responsive mobile layout without horizontal page overflow.
+- Reduced-motion preference support.
+- No JavaScript errors, no console errors and no HTTP/HTTPS requests.
+- Desktop and mobile screenshots visually inspected.
+
+Scope: Chromium functional testing and mobile-width layout simulation.
+Physical phones and other browser engines were not tested. Browsers may differ
+in how they retain localStorage for local files; see README.txt.
